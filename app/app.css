@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #17cf54;
+  --color-background-light: #fbfcfb;
+  --color-background-dark: #112116;
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #1a2a20;
+  --font-display: "Inter", sans-serif;
+}
+
+.app-container {
+  @apply *:mx-auto *:max-w-7xl *:w-full
+}
