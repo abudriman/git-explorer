@@ -59,8 +59,8 @@ function UserList() {
       </p>
       <ul className="flex flex-col gap-4 max-w-full overflow-clip ">
         {data.items.slice(0, 5).map((user) => (
-          <li>
-            <UserCard key={user.id} user={user} />
+          <li key={user.id}>
+            <UserCard user={user} />
           </li>
         ))}
       </ul>

@@ -65,9 +65,10 @@ export default function Home() {
             onKeyDown={(e) => e.key === "Enter" && handleSearch()}
             // Auto focus only when no search query was provided
             autoFocus={!search}
+            data-testid="search-input"
           />
         </label>
-        <button className="btn btn-primary" onClick={() => handleSearch()}>
+        <button className="btn btn-primary" onClick={() => handleSearch()} data-testid="search-button">
           Search
         </button>
       </span>

@@ -4,7 +4,7 @@ import { RepoSkeleton } from "./repo-card";
 
 function UserCard({ user }: { user: User }) {
   return (
-    <div className="collapse collapse-arrow bg-base-100 border-base-300 border">
+    <div className="collapse collapse-arrow bg-base-100 border-base-300 border" data-testid="user-card">
       <input type="checkbox" defaultChecked />
       <div className="collapse-title font-semibold cursor-pointer">
         <span className="flex items-center gap-2">
@@ -13,7 +13,7 @@ function UserCard({ user }: { user: User }) {
             src={user.avatar_url}
             alt="avatar"
           />
-          <p className="break-all line-clamp-1">{user.login}</p>
+          <p className="break-all line-clamp-1" data-testid="user-login">{user.login}</p>
         </span>
       </div>
       <div className="collapse-content text-sm">

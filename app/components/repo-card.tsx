@@ -4,14 +4,14 @@ import { LANGUAGE_COLORS } from "~/constants/LANGUAGE_COLORS";
 
 function RepoCard({ repo }: { repo: Repository }) {
   return (
-    <li>
+    <li data-testid="repo-card">
       <a
         href={repo.html_url}
         className="p-2 flex flex-col gap-2 border border-primary rounded-lg min-h-full hover:bg-primary/10"
         target="_blank"
         rel="noopener noreferrer"
       >
-        <p className="font-semibold break-all line-clamp-1" title={repo.name}>
+        <p className="font-semibold break-all line-clamp-1" title={repo.name} data-testid="repo-name">
           {repo.name}
         </p>
         <p className="line-clamp-3 flex-1" title={repo.description}>
