@@ -1,14 +1,15 @@
 @import "tailwindcss";
 
+@plugin "daisyui" {
+  themes: emerald --default, dim --prefersdark;
+}
+
 @theme {
-  --color-primary: #17cf54;
-  --color-background-light: #fbfcfb;
-  --color-background-dark: #112116;
-  --color-surface-light: #ffffff;
-  --color-surface-dark: #1a2a20;
   --font-display: "Inter", sans-serif;
 }
 
+@custom-variant dark (&:where(.dark, .dark *, [data-theme=dim], [data-theme=dim] *));
+
 .app-container {
-  @apply *:mx-auto *:max-w-7xl *:w-full
+  @apply *:mx-auto *:max-w-7xl *:w-full *:px-4 *:py-4
 }

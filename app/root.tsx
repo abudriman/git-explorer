@@ -28,6 +28,16 @@ export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <head>
+        <script>
+          {`
+        const savedTheme = localStorage.getItem('theme');
+        // Get the body element
+        const htmlElement = document.documentElement;
+
+        // Set the data-theme attribute
+        htmlElement.setAttribute('data-theme', savedTheme || 'default');
+    `}
+        </script>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Meta />
